@@ -13,8 +13,8 @@ A C++17 graph traversal and shortest-path CLI project implementing BFS and Dijks
 
 ```text
 Graph-Pathfinder/
-├── src/
-│   └── main.cpp
+├── code/
+│   └── Graph_Pathfinder.cpp
 ├── .gitignore
 └── README.md
 ```
@@ -22,6 +22,6 @@ Graph-Pathfinder/
 ## Build & Run
 
 ```bash
-g++ -std=c++17 -O2 src/main.cpp -o graph_pathfinder
+g++ -std=c++17 -O2 src/Graph_Pathfinder.cpp -o graph_pathfinder
 ./graph_pathfinder
 ```
